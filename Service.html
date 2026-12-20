@@ -1,268 +1,486 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Services</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Full-stack development, data analysis, automation, cloud, and API integrations. Explore Sunny Kumar’s skills and approach."
+    />
+    <meta name="theme-color" content="#060911" />
+    <meta property="og:title" content="Expertise — Sunny Kumar" />
+    <meta
+      property="og:description"
+      content="Full-stack development, data analysis, automation, cloud, and API integrations. Explore Sunny Kumar’s skills and approach."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Expertise — Sunny Kumar</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <script src="theme.js"></script>
     <link rel="stylesheet" href="style.css" />
-    <link rel="shortcut icon" href="images/image.png" type="image/x-icon" />
+    <link rel="stylesheet" href="studio.css" />
+    <script src="data.js" defer></script>
+    <script src="main.js" defer></script>
+    <noscript>
+      <style>
+        @media (max-width: 720px) {
+          .mobile-nav[hidden] {
+            display: block !important;
+          }
+          .menu-toggle,
+          .command-trigger,
+          .theme-toggle {
+            display: none !important;
+          }
+          .site-header {
+            position: static;
+          }
+        }
+      </style>
+    </noscript>
   </head>
-  <body>
-    <div class="mobile-menu-items">
-      <div class="close-icon">
-        <img src="images/close-icon.svg" alt="" />
-      </div>
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-          <a href="Service.html">Services</a>
-          <a href="Blog.html">Blog</a>
-          <a href="Contact.html">Contact Us</a>
-          <a href="index.html" class="btn">Learn</a>
-    </div>
-
-    <div class="container">
-      <nav>
-        <div class="logo">
-          <a href="https://portfolioo-nine-zeta.vercel.app/index.html#">
-  <img src="images/newn.png" alt="" style="height:60px;">
-</a>
-        </div>
-
-        <div class="menu-items">
+  <body id="top" data-page="Service.html">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html" aria-label="Sunny Kumar, home">
+          <svg viewBox="0 0 55 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M28 4H11L2 13l6 9h10l2 3-5 5H3l-2 6h17l10-10-6-10H11l-1-2 4-4h12Z" fill="#6195ff" />
+            <path d="M33 4h7l-4 13L47 4h8L40 21l9 15h-9l-7-12-4 12h-7Z" fill="currentColor" />
+          </svg>
+          <span class="brand-name">Sunny Kumar</span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
           <a href="index.html">Home</a>
-          <a href="about.html">About Us</a>
-              <a href="Service.html">Services</a>
-              <a href="Blog.html">Blog</a>
-              <a href="Contact.html">Contact Us</a>
-          
+          <a href="projects.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="Service.html" aria-current="page">Expertise</a>
+          <a href="Blog.html">Notes</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="icon-button command-trigger"
+            aria-label="Open quick navigation"
+            title="Quick navigation (Ctrl / ⌘ K)"
+          >
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="10.5" cy="10.5" r="6.5" />
+              <path d="m16 16 5 5" />
+            </svg>
+          </button>
+          <button class="icon-button theme-toggle" aria-label="Switch to dark theme" title="Change theme">
+            <svg
+              class="icon moon-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M20.5 14A8.5 8.5 0 0 1 10 3.5 8.5 8.5 0 1 0 20.5 14Z" /></svg
+            ><svg
+              class="icon sun-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5" />
+            </svg>
+          </button>
+          <a class="header-contact" href="Contact.html">
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="2" y="4" width="20" height="16" rx="3" />
+              <path d="m3 6 9 7 9-7" />
+            </svg>
+            Let’s talk
+          </a>
+          <button
+            class="icon-button menu-toggle"
+            aria-label="Open navigation"
+            aria-controls="mobile-nav"
+            aria-expanded="false"
+          >
+            <svg
+              class="icon menu-open"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 7h16M4 12h16M4 17h16" /></svg
+            ><svg
+              class="icon menu-close"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m6 6 12 12M6 18 18 6" />
+            </svg>
+          </button>
         </div>
-
-        <div class="menu-icon">
-          <img src="images/menu-icon.svg" alt="" />
-        </div>
+      </div>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+        <a href="index.html">Home</a>
+        <a href="projects.html">Work</a>
+        <a href="about.html">About</a>
+        <a href="Service.html" aria-current="page">Expertise</a>
+        <a href="Blog.html">Notes</a>
+        <a href="Contact.html">Let’s talk</a>
       </nav>
-    </div>
-
-
-    <!-- End of nav -->
-
-    <div class="post-container">
-      <div class="container">
-        <div class="content">
-          <div class="blog-list">
-            <h2>All Services</h2>
-            <div class="cards-container">
-              <div class="card">
-                <a href="#">
-                  <img src="images/data ana.png" alt="" />
-                </a>
-                <div class="blog-list-content">
-                  <a href="#">
-                    <h3>Data Analyst.</h3>
-                  </a>
-                  <div class="labels">
-                    <a href="#" class="label">Marketing Analysis</a>
-                    <a href="#" class="label">Company Analysis</a>
-                    
-
-
-                    
-                  </div>
-                  <p>
-                    Data Analytics. Data and Business growth.
-                  </p>
-                </div>
-              </div>
-              <div class="card">
-                <a href="#">
-                  <img src="images/head.png" alt="" />
-                </a>
-                <div class="blog-list-content">
-                  <a href="#">
-                    <h3>website Development.</h3>
-                  </a>
-                  <div class="labels">
-                    <a href="#" class="label">Web Development Dev</a>
-                    <a href="#" class="label">Fornt End</a>
-                    <a href="#" class="label">Backend</a>
-                    <a href="#" class="label">full-stack</a>
-                  </div>
-                  <p>
-                    Improve your Web UI/UX website with advanced animations and
-                    optimization tips.
-                  </p>
-                </div>
-              </div>
-
-              <div class="card">
-                <a href="#">
-                  <img src="images/blog3.jpg" alt="" />
-                </a>
-                <div class="blog-list-content">
-                  <a href="#">
-                    <h3>Cloud Service</h3>
-                  </a>
-                  <div class="labels">
-                    <a href="#" class="label">AWS</a>
-                    <a href="#" class="label">Azure</a>
-                  </div>
-                  <p>
-                    Deploy your applications in seconds with flexible cloud server hosting options.
-                  </p>
-                </div>
-              </div>
-
-              <!-- <div class="card">
-                <a href="#">
-                  <img src="images/blog1.jpg" alt="" />
-                </a>
-                <div class="blog-list-content">
-                  <a href="#">
-                    <h3>Getting Started with Game Development Using Flutter</h3>
-                  </a>
-                  <div class="labels">
-                    <a href="#" class="label">Game Dev</a>
-                    <a href="#" class="label">Programming</a>
-                  </div>
-                  <p>
-                    Learn the basics of game development with Flutter and create
-                    your first game.
-                  </p>
-                </div>
-              </div> -->
-
-              <!-- <div class="card">
-                <a href="#">
-                  <img src="images/blog2.jpg" alt="" />
-                </a>
-                <div class="blog-list-content">
-                  <a href="#">
-                    <h3>Game Dev: Animations & Optimization</h3>
-                  </a>
-                  <div class="labels">
-                    <a href="#" class="label">Game Dev</a>
-                    <a href="#" class="label">Animations</a>
-                  </div>
-                  <p>
-                    Improve your Flutter games with advanced animations and
-                    optimization tips.
-                  </p>
-                </div>
-              </div> -->
-            </div>
-          </div>
-        </div>
-        <aside>
-          <div class="widget popular-posts">
-            <h3>Services</h3>
-            <div class="widget-content">
-              <div class="card">
-                <img src="images/data ana.png" alt="" />
-                <a href="#">Data Analytics. Data and Business growth </a>
-              </div>
-
-              <div class="card">
-                <img src="images/head.png" alt="" />
-                <a href="#">website Development Improve your Web UI/UX Backend website</a>
-              </div>
-
-              <div class="card">
-                <img src="images/blog3.jpg" alt="" />
-                <a href="#">Cloud Service Deploy your applications in seconds</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="widget recent-comments">
-            <h3>Recent Comments</h3>
-            <div class="widget-content">
-              <div class="card">
-                <a href="#"
-                  ><strong>John Doe:</strong> “This guide was incredibly
-                  helpful! I finally understand how to make my app look great on
-                  all devices.”</a
+    </header>
+    <main id="main">
+      <section class="page-intro shell reveal">
+        <p class="eyebrow">EXPERTISE</p>
+        <h1>What I can build<br /><em>for your team.</em></h1>
+        <div class="intro-bottom"><p>From an online store to a reporting dashboard, I develop the interface, connect your data and automate the steps your team repeats.</p></div>
+      </section>
+      <section class="shell section-tight">
+        <div class="services-list">
+          <details class="service-row reveal" open>
+            <summary>
+              <span class="service-number">01</span>
+              <span class="service-title">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
                 >
+                  <path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18" />
+                </svg>
+                Full-stack development
+              </span>
+              <span class="expand-sign">+</span>
+            </summary>
+            <div class="service-detail">
+              <div>
+                <h3>Online stores, customer accounts and admin tools</h3>
+                <p>
+                  I build responsive websites and connect them to sign-in, checkout, order tracking and inventory tools.
+                </p>
               </div>
-
-              <div class="card">
-                <a href="#"
-                  ><strong>Jane Smith:</strong> “Great insights on state
-                  management. The examples were clear and easy to follow.”</a
+              <div class="tags">
+                <span>React / Next.js</span>
+                <span>Node.js / Express</span>
+                <span>REST APIs</span>
+                <span>MongoDB / PostgreSQL</span>
+              </div>
+            </div>
+          </details>
+          <details class="service-row reveal">
+            <summary>
+              <span class="service-number">02</span>
+              <span class="service-title">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
                 >
+                  <ellipse cx="12" cy="5" rx="8" ry="3" />
+                  <path d="M4 5v7c0 4 16 4 16 0V5M4 12v7c0 4 16 4 16 0v-7" />
+                </svg>
+                Data & automation
+              </span>
+              <span class="expand-sign">+</span>
+            </summary>
+            <div class="service-detail">
+              <div>
+                <h3>Dashboards, reports and scheduled reminders</h3>
+                <p>
+                  I turn spreadsheets and database records into reports that show what needs attention, who owns it and what is still pending.
+                </p>
+              </div>
+              <div class="tags">
+                <span>Python / Pandas</span>
+                <span>SQL</span>
+                <span>Power BI</span>
+                <span>Google Sheets / Apps Script</span>
               </div>
             </div>
-          </div>
-
-          <div class="widget categories-list">
-            <h3>Categories</h3>
-            <div class="widget-content">
-              <a href="#" class="label">Data Analyst</a>
-              <a href="#" class="label">Web Development</a>
-              <a href="#" class="label">Cloud Service</a>
-              <a href="#" class="label">Business growth Ideas</a>
-              <a href="#" class="label">Programming</a>
-           
+          </details>
+          <details class="service-row reveal">
+            <summary>
+              <span class="service-number">03</span>
+              <span class="service-title">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M6 18h12a4 4 0 0 0 0-8h-.5A6 6 0 0 0 6 8a5 5 0 0 0 0 10Z" />
+                </svg>
+                Cloud & integrations
+              </span>
+              <span class="expand-sign">+</span>
+            </summary>
+            <div class="service-detail">
+              <div>
+                <h3>Cloud hosting and API integrations</h3>
+                <p>
+                  I connect apps to cloud storage and external services, configure deployments and check that the main workflows run on the live site.
+                </p>
+              </div>
+              <div class="tags">
+                <span>AWS S3 / EC2</span>
+                <span>API integration</span>
+                <span>Git / GitHub</span>
+                <span>Deployment</span>
+              </div>
             </div>
-          </div>
-
-          <div class="widget">
-            <a href="#" class="download-btn">Download Free E-Book</a>
-          </div>
-        </aside>
-      </div>
-    </div>
-
-    
-    <div class="featured">
-      <div class="container">
-        <h2>Expertise on</h2>
-        <div class="logos">
-          <img src="images/python p.png" alt="" />
-          <!-- <img src="images/images-removebg-preview.png" alt="" /> -->
-          <img src="images/sql.png" alt="" />
-          <img src="images/chip.png" alt="" />
-          <img src="images/mongodb_original_wordmark_logo_icon_146425.png" alt="" />
-          <img src="images/javascript.png" alt="" />
-          <img src="images/react.png" alt="" />
-          <img src="images/nodejs.png" alt="" />
-          <img src="images/typescript.png" alt="" />
-          <img src="images/800px-Amazon_Web_Services_Logo.svg.png" alt="" />
+          </details>
         </div>
-      </div>
-    </div>
-
-    <footer>
-      <div class="container">
-        <div class="top">
-          <div class="left">
-            <a href="https://portfolioo-nine-zeta.vercel.app/index.html#">
-  <img src="images/newn.png" alt="" style="height:100px;">
-</a>
-                        <p>Creating innovative solutions for a connected world.</p>
-          </div>
-
-          <div class="right">
-            <p>Follow us on</p>
-            <div class="social">
-              <a href="#">
-                <img src="images/x-logo.svg" alt="" />
-              </a>
-
-              <a href="#">
-                <img src="images/instagram-logo.svg" alt="" />
-              </a>
-
-              <a href="#">
-                <img src="images/dribbble-logo.svg" alt="" />
-              </a>
-            </div>
+      </section>
+      <section class="section shell">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">THE STACK</p>
+            <h2>
+              Tools I work with.
+              <br />
+              <em>Skills I keep growing.</em>
+            </h2>
           </div>
         </div>
-
-        
+        <div class="skill-groups">
+          <article class="skill-group reveal">
+            <p class="eyebrow">FRONTEND</p>
+            <h3>The part people feel.</h3>
+            <div class="skill-chips">
+              <span>React.js</span>
+              <span>Next.js</span>
+              <span>JavaScript</span>
+              <span>TypeScript</span>
+              <span>HTML & CSS</span>
+              <span>React Native / Expo</span>
+            </div>
+          </article>
+          <article class="skill-group reveal">
+            <p class="eyebrow">BACKEND</p>
+            <h3>The part that holds it together.</h3>
+            <div class="skill-chips">
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>REST APIs</span>
+              <span>Python</span>
+              <span>MongoDB</span>
+              <span>PostgreSQL / MySQL</span>
+            </div>
+          </article>
+          <article class="skill-group reveal">
+            <p class="eyebrow">DATA & AUTOMATION</p>
+            <h3>The part that makes it useful.</h3>
+            <div class="skill-chips">
+              <span>SQL</span>
+              <span>Pandas / NumPy</span>
+              <span>Power BI</span>
+              <span>Google Sheets / Apps Script</span>
+              <span>GIS / QGIS</span>
+              <span>Machine learning</span>
+            </div>
+          </article>
+          <article class="skill-group reveal">
+            <p class="eyebrow">CLOUD & WORKFLOW</p>
+            <h3>The part that connects it all.</h3>
+            <div class="skill-chips">
+              <span>AWS S3 / EC2</span>
+              <span>Git / GitHub</span>
+              <span>API testing / Postman</span>
+              <span>Firebase</span>
+              <span>Application deployment</span>
+              <span>WordPress</span>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="process-band">
+        <div class="shell">
+          <div class="section-head reveal">
+            <div>
+              <p class="eyebrow">HOW I WORK</p>
+              <h2>
+                A thoughtful process.
+                <br />
+                <em>A practical outcome.</em>
+              </h2>
+            </div>
+          </div>
+          <div class="process-grid">
+            <article class="reveal">
+              <span class="process-num">01</span>
+              <h3>Understand</h3>
+              <p>Clarify the goal, the user, and what a useful outcome looks like.</p>
+            </article>
+            <article class="reveal">
+              <span class="process-num">02</span>
+              <h3>Design</h3>
+              <p>Shape the flow, organise the information, and choose the right foundation.</p>
+            </article>
+            <article class="reveal">
+              <span class="process-num">03</span>
+              <h3>Build</h3>
+              <p>Connect the interface, the logic, and the data in small, complete steps.</p>
+            </article>
+            <article class="reveal">
+              <span class="process-num">04</span>
+              <h3>Refine</h3>
+              <p>Check the details, review the experience, and improve what matters.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="shell faq-section section">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">A FEW ANSWERS</p>
+            <h2>
+              Good questions.
+              <br />
+              <em>Clear expectations.</em>
+            </h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>
+              What kinds of projects can you help with?
+              <span>+</span>
+            </summary>
+            <p>
+              I can build an online store, connect a website to its backend or turn a manual spreadsheet into a dashboard with automated reminders. I work from Delhi NCR and can collaborate remotely.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Can you work on both the interface and backend?
+              <span>+</span>
+            </summary>
+            <p>
+              Yes. For Zewelra, I built the storefront, customer accounts and checkout along with the APIs and the admin tools for managing products and orders.
+            </p>
+          </details>
+          <details>
+            <summary>
+              What should I share to get started?
+              <span>+</span>
+            </summary>
+            <p>
+              Use the contact page to prepare an email, or write directly to
+              <a href="mailto:sunnykr9012@gmail.com">sunnykr9012@gmail.com</a>. Include the problem, current context, and what you hope to build.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="invitation shell reveal"><div><p>GET IN TOUCH</p><h2>Let’s work together.</h2></div><a class="button button-light" href="Contact.html">Discuss a project</a></section>
+    </main>
+    <footer class="base">
+ <div class="shell">
+ <div class="footer-grid">
+  <div class="identity">
+   <a class="company" href="about.html#kramalaya" aria-label="About KramalayaX-S"><img src="images/newn.png" width="182" height="52" alt="KramalayaX-S"></a>
+   <p>Founded by Sunny Kumar<br>Full-stack developer &amp; data analyst</p>
+  </div>
+  <nav aria-label="Footer"><h2>Explore</h2><a href="projects.html">Projects</a><a href="about.html">About me</a><a href="Service.html">Expertise</a><a href="Blog.html">Notes</a></nav>
+  <div><h2>Contact</h2><a href="mailto:sunnykr9012@gmail.com">sunnykr9012@gmail.com</a><a href="tel:+919718809529">+91 97188 09529</a><a href="Contact.html">Write a message</a></div>
+  <div><h2>Connect</h2><a class="git-link" href="https://github.com/sunnykr9012" target="_blank" rel="noopener noreferrer"><svg fill="currentColor" aria-hidden="true"  viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a><p>Faridabad, India</p><time class="local-time">India Standard Time</time></div>
+ </div>
+ <div class="legal"><span>© <span data-year>2026</span> Sunny Kumar</span><a href="#top">Back to top</a></div>
+ </div></footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <dialog class="content-dialog" id="detail-dialog" aria-labelledby="detail-title">
+      <button class="icon-button dialog-close" aria-label="Close details">
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.65"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="m6 6 12 12M6 18 18 6" />
+        </svg>
+      </button>
+      <div id="detail-body"><h2 id="detail-title" class="sr-only">Project and article details</h2></div>
+    </dialog>
+    <dialog id="command-dialog" class="command-dialog" aria-labelledby="command-title">
+      <div class="command-header">
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.65"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="10.5" cy="10.5" r="6.5" />
+          <path d="m16 16 5 5" />
+        </svg>
+        <label id="command-title" class="sr-only" for="command-input">Quick navigation</label>
+        <input
+          id="command-input"
+          type="search"
+          placeholder="Where would you like to go?"
+          autocomplete="off"
+        />
+        <button class="key-button command-close" aria-label="Close quick navigation">Esc</button>
       </div>
-    </footer>
-
-    <script src="main.js"></script>
+      <p class="command-label">PAGES & SELECTED WORK</p>
+      <div id="command-results"></div>
+      <div class="command-footer">
+        <span>↑ ↓ to move · Enter to open</span>
+        <span>Esc to close</span>
+      </div>
+    </dialog>
   </body>
 </html>

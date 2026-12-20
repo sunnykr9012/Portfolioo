@@ -1,139 +1,444 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact Me</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Discuss a software engineering role, development project, or data and automation workflow with Sunny Kumar."
+    />
+    <meta name="theme-color" content="#060911" />
+    <meta property="og:title" content="Contact — Sunny Kumar" />
+    <meta
+      property="og:description"
+      content="Discuss a software engineering role, development project, or data and automation workflow with Sunny Kumar."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Contact — Sunny Kumar</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <script src="theme.js"></script>
     <link rel="stylesheet" href="style.css" />
-    <link rel="shortcut icon" href="images/image.png" type="image/x-icon" />
+    <link rel="stylesheet" href="studio.css" />
+    <script src="data.js" defer></script>
+    <script src="main.js" defer></script>
+    <noscript>
+      <style>
+        @media (max-width: 720px) {
+          .mobile-nav[hidden] {
+            display: block !important;
+          }
+          .menu-toggle,
+          .command-trigger,
+          .theme-toggle {
+            display: none !important;
+          }
+          .site-header {
+            position: static;
+          }
+        }
+      </style>
+    </noscript>
   </head>
-  <body>
-    <div class="mobile-menu-items">
-      <div class="close-icon">
-        <img src="images/close-icon.svg" alt="" />
-      </div>
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-          <a href="Service.html">Services</a>
-          <a href="Blog.html">Blog</a>
-          <a href="Contact.html">Contact Us</a>
-          <a href="index.html" class="btn">Learn</a>
-    </div>
-
-    <div class="container">
-      <nav>
-        <div class="logo">
-           <a href="https://portfolioo-nine-zeta.vercel.app/index.html#">
-  <img src="images/newn.png" alt="" style="height:60px;">
-</a>
-        </div>
-
-        <div class="menu-items">
+  <body id="top" data-page="Contact.html">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="index.html" aria-label="Sunny Kumar, home">
+          <svg viewBox="0 0 55 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M28 4H11L2 13l6 9h10l2 3-5 5H3l-2 6h17l10-10-6-10H11l-1-2 4-4h12Z" fill="#6195ff" />
+            <path d="M33 4h7l-4 13L47 4h8L40 21l9 15h-9l-7-12-4 12h-7Z" fill="currentColor" />
+          </svg>
+          <span class="brand-name">Sunny Kumar</span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
           <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-          <a href="Service.html">Services</a>
-          <a href="Blog.html">Blog</a>
-          <a href="Contact.html">Contact Us</a>
-          
+          <a href="projects.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="Service.html">Expertise</a>
+          <a href="Blog.html">Notes</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="icon-button command-trigger"
+            aria-label="Open quick navigation"
+            title="Quick navigation (Ctrl / ⌘ K)"
+          >
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="10.5" cy="10.5" r="6.5" />
+              <path d="m16 16 5 5" />
+            </svg>
+          </button>
+          <button class="icon-button theme-toggle" aria-label="Switch to dark theme" title="Change theme">
+            <svg
+              class="icon moon-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M20.5 14A8.5 8.5 0 0 1 10 3.5 8.5 8.5 0 1 0 20.5 14Z" /></svg
+            ><svg
+              class="icon sun-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5" />
+            </svg>
+          </button>
+          <a class="header-contact" href="#contact-form" aria-current="page">
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="2" y="4" width="20" height="16" rx="3" />
+              <path d="m3 6 9 7 9-7" />
+            </svg>
+            Let’s talk
+          </a>
+          <button
+            class="icon-button menu-toggle"
+            aria-label="Open navigation"
+            aria-controls="mobile-nav"
+            aria-expanded="false"
+          >
+            <svg
+              class="icon menu-open"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 7h16M4 12h16M4 17h16" /></svg
+            ><svg
+              class="icon menu-close"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m6 6 12 12M6 18 18 6" />
+            </svg>
+          </button>
         </div>
-
-        <div class="menu-icon">
-          <img src="images/menu-icon.svg" alt="" />
-        </div>
+      </div>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+        <a href="index.html">Home</a>
+        <a href="projects.html">Work</a>
+        <a href="about.html">About</a>
+        <a href="Service.html">Expertise</a>
+        <a href="Blog.html">Notes</a>
+        <a href="Contact.html">Let’s talk</a>
       </nav>
-    </div>
-
-    <!-- End of nav -->
-
-    <div class="post-container">
-      <div class="container not-found">
-        <div class="left">
-          <img src="images/404.webp" alt="" />
+    </header>
+    <main id="main">
+      <section class="shell contact-layout">
+    <div class="contact-info">
+    <div class="open"><i></i>Open to opportunities</div>
+    <h1>Let’s talk<span class="stop">.</span></h1>
+    <p>Have a project in mind or a role to discuss? Tell me what you’re working on and how I can help.</p>
+    <div class="contact-method">
+            <span>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 6 9 7 9-7" />
+              </svg>
+              EMAIL
+            </span>
+            <div>
+              <a href="mailto:sunnykr9012@gmail.com">sunnykr9012@gmail.com</a>
+              <button
+                class="icon-button copy-email"
+                aria-label="Copy email address"
+                title="Copy email address"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="8" y="8" width="12" height="13" rx="2" />
+                  <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="contact-method">
+            <span>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m8 3 3 5-3 3a16 16 0 0 0 5 5l3-3 5 3c-1 7-7 6-13 0S1 4 8 3Z" />
+              </svg>
+              PHONE
+            </span>
+            <a href="tel:+919718809529">+91 97188 09529</a>
+          </div>
+          <div class="contact-method">
+            <span>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 14 0Z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              LOCATION
+            </span>
+            <p>Faridabad, Delhi/NCR, India</p>
+            <small>Open to remote collaboration across India.</small>
+          </div>
+          <a class="git-link profile-link" target="_blank" rel="noopener noreferrer" href="https://github.com/sunnykr9012"><svg fill="currentColor" aria-hidden="true"  viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>github.com/sunnykr9012</a>
         </div>
-        <section id="contact" style="background: #f9f9f9; padding: 60px 20px; font-family: 'Segoe UI', sans-serif;">
-          <div style="max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 30px; align-items: flex-start; justify-content: center;">
-            
-            <!-- Contact Info -->
-            <div style="flex: 1; min-width: 300px;">
-              <div class="heading-container" style="text-align: center;">
-                <h2 style="font-size: 32px; color: #333; margin-bottom: 10px;">Still have questions?</h2>
-                <p style="font-size: 18px; color: #777; margin-bottom: 40px;">
-                  Contact us for more information or assistance.
-                </p>
+        <div class="contact-form-wrap reveal">
+          <form id="contact-form" action="mailto:sunnykr9012@gmail.com" method="post" enctype="text/plain">
+            <h2>Write a message</h2>
+            <p class="form-intro">Preview your email before you send it.</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="name">
+                  Your name
+                  <span>*</span>
+                </label>
+                <input
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  maxlength="100"
+                  placeholder="Your full name"
+                  required
+                />
               </div>
-        
-              <div style="background: #fff; padding: 30px; border-radius: 16px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);">
-                <div style="font-size: 15px; padding: 12px 0; border-bottom: 1px solid #eee;">
-                  <span style="font-weight: bold; color: #444; margin-right: 10px;">👤 Name:</span>
-                  Sunny Kumar
-                </div>
-                <div style="font-size: 15px; padding: 12px 0; border-bottom: 1px solid #eee;">
-                  <span style="font-weight: bold; color: #444; margin-right: 10px;">📧 Email:</span>
-                  sunnykr9012@gmail.com
-                </div>
-                <div style="font-size: 15px; padding: 12px 0; border-bottom: 1px solid #eee;">
-                  <span style="font-weight: bold; color: #444; margin-right: 10px;">📞 Phone:</span>
-                  +91-9718809529
-                </div>
-                <div style="font-size: 15px; padding: 12px 0;">
-                  <span style="font-weight: bold; color: #444; margin-right: 10px;">🏠 Address:</span>
-                  FARIDABAD
-                </div>
+              <div class="form-field">
+                <label for="email">
+                  Email address
+                  <span>*</span>
+                </label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  maxlength="160"
+                  placeholder="you@company.com"
+                  required
+                />
               </div>
             </div>
-        
-            <!-- Google Map Embed -->
-            <div style="flex: 1; min-width: 300px;">
-              <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1752.1437396986113!2d77.21971919469602!3d28.63284999094405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce39f2f000001%3A0xabcdef1234567890!2sMG%20Road%2C%20New%20Delhi!5e0!3m2!1sen!2sin!4v1713429000000" 
-                width="100%" 
-                height="350" 
-                style="border:0; border-radius: 16px;" 
-                allowfullscreen="" 
-                loading="lazy" 
-                referrerpolicy="no-referrer-when-downgrade">
-              </iframe>
+            <div class="form-grid"><div class="form-field"><label for="company">Company (optional)</label><input id="company" autocomplete="organization" name="company" maxlength="100" placeholder="Organisation name"></div>
+  <div class="form-field"><label for="interest">Topic</label>
+              <select id="interest" name="interest">
+                <option>A development project</option>
+                <option>A job opportunity</option>
+                <option>Data & automation</option>
+                <option>A collaboration</option>
+                <option>Just saying hello</option>
+              </select></div>
             </div>
-        
-          </div>
-        </section>
-        
-      </div>
-    </div>
-
-    <footer>
-      <div class="container">
-        <div class="top">
-          <div class="left">
-   <a href="https://portfolioo-nine-zeta.vercel.app/index.html#">
-  <img src="images/newn.png" alt="" style="height:100px;">
-</a>
-                        <p>Creating innovative solutions for a connected world.</p>
-          </div>
-
-          <div class="right">
-            <p>Follow us on</p>
-            <div class="social">
-              <a href="#">
-                <img src="images/x-logo.svg" alt="" />
-              </a>
-
-              <a href="#">
-                <img src="images/instagram-logo.svg" alt="" />
-              </a>
-
-              <a href="#">
-                <img src="images/dribbble-logo.svg" alt="" />
-              </a>
+            <div class="form-field">
+              <label for="message">
+                Message
+                <span>*</span>
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                minlength="10"
+                maxlength="2000"
+                required
+                placeholder="What would you like to build or discuss?"
+              ></textarea>
+              <div class="field-hint">
+                <span>At least 10 characters</span>
+                <span id="message-count">0 / 2000</span>
+              </div>
             </div>
-          </div>
+            <button class="button button-primary" type="submit">Preview message</button>
+            <p class="form-disclaimer">
+              Your details stay in this browser until you open Gmail or your email app.
+            </p>
+            <noscript>
+              <p>
+                To contact me, email
+                <a href="mailto:sunnykr9012@gmail.com">sunnykr9012@gmail.com</a>.
+              </p>
+            </noscript>
+          </form>
+          <section class="email-draft" id="email-draft" aria-labelledby="draft-title" hidden>
+            <span class="draft-icon">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12 4 4L19 6" />
+              </svg>
+            </span>
+            <h2 id="draft-title" tabindex="-1">Your draft is ready.</h2>
+            <p>Check the details, then choose where to send your email.</p>
+            <dl>
+              <dt>To</dt>
+              <dd>sunnykr9012@gmail.com</dd>
+              <dt>Subject</dt>
+              <dd id="draft-subject"></dd>
+            </dl>
+            <pre id="draft-body"></pre>
+            <a id="gmail" class="button button-primary" href="https://mail.google.com/mail/" target="_blank" rel="noopener noreferrer">Open in Gmail</a>
+    <a class="button ghost" id="open-email" href="mailto:sunnykr9012@gmail.com">
+              Open email app
+            </a>
+            <div class="draft-actions">
+              <button class="text-link" id="copy-draft">
+                Copy email text
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="8" y="8" width="12" height="13" rx="2" />
+                  <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" />
+                </svg>
+              </button>
+              <button class="text-link" id="edit-draft">Edit details</button>
+            </div>
+            <p class="form-disclaimer">
+              No email app configured? Copy the draft into your preferred email service and send it to the
+              address above.
+            </p>
+          </section>
         </div>
-
-        
-        </div>
+      </section>
+    </main>
+    <footer class="base">
+ <div class="shell">
+ <div class="footer-grid">
+  <div class="identity">
+   <a class="company" href="about.html#kramalaya" aria-label="About KramalayaX-S"><img src="images/newn.png" width="182" height="52" alt="KramalayaX-S"></a>
+   <p>Founded by Sunny Kumar<br>Full-stack developer &amp; data analyst</p>
+  </div>
+  <nav aria-label="Footer"><h2>Explore</h2><a href="projects.html">Projects</a><a href="about.html">About me</a><a href="Service.html">Expertise</a><a href="Blog.html">Notes</a></nav>
+  <div><h2>Contact</h2><a href="mailto:sunnykr9012@gmail.com">sunnykr9012@gmail.com</a><a href="tel:+919718809529">+91 97188 09529</a><a href="Contact.html">Write a message</a></div>
+  <div><h2>Connect</h2><a class="git-link" href="https://github.com/sunnykr9012" target="_blank" rel="noopener noreferrer"><svg fill="currentColor" aria-hidden="true"  viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a><p>Faridabad, India</p><time class="local-time">India Standard Time</time></div>
+ </div>
+ <div class="legal"><span>© <span data-year>2026</span> Sunny Kumar</span><a href="#top">Back to top</a></div>
+ </div></footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <dialog class="content-dialog" id="detail-dialog" aria-labelledby="detail-title">
+      <button class="icon-button dialog-close" aria-label="Close details">
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.65"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="m6 6 12 12M6 18 18 6" />
+        </svg>
+      </button>
+      <div id="detail-body"><h2 id="detail-title" class="sr-only">Project and article details</h2></div>
+    </dialog>
+    <dialog id="command-dialog" class="command-dialog" aria-labelledby="command-title">
+      <div class="command-header">
+        <svg
+          class="icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.65"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="10.5" cy="10.5" r="6.5" />
+          <path d="m16 16 5 5" />
+        </svg>
+        <label id="command-title" class="sr-only" for="command-input">Quick navigation</label>
+        <input
+          id="command-input"
+          type="search"
+          placeholder="Where would you like to go?"
+          autocomplete="off"
+        />
+        <button class="key-button command-close" aria-label="Close quick navigation">Esc</button>
       </div>
-    </footer>
-
-    <script src="main.js"></script>
+      <p class="command-label">PAGES & SELECTED WORK</p>
+      <div id="command-results"></div>
+      <div class="command-footer">
+        <span>↑ ↓ to move · Enter to open</span>
+        <span>Esc to close</span>
+      </div>
+    </dialog>
   </body>
 </html>
